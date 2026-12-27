@@ -203,10 +203,10 @@ html.dark .card-container {
   border-color: #CB3837;
 }
 html.dark .color-npm_package {
-  background: darken(#CB3837, 10);
+  background: rgb(64.4257703081%, 17.0728291317%, 16.7507002801%);
 }
 html.dark .color-npm_package .card-container {
-  border-color: darken(#CB3837, 10);
+  border-color: rgb(64.4257703081%, 17.0728291317%, 16.7507002801%);
 }
 
 .color-pip_package {
@@ -216,10 +216,10 @@ html.dark .color-npm_package .card-container {
   border-color: #006DAD;
 }
 html.dark .color-pip_package {
-  background: darken(#006DAD, 10);
+  background: rgb(0%, 30.1439419699%, 47.8431372549%);
 }
 html.dark .color-pip_package .card-container {
-  border-color: darken(#006DAD, 10);
+  border-color: rgb(0%, 30.1439419699%, 47.8431372549%);
 }
 
 .color-web {
@@ -229,10 +229,10 @@ html.dark .color-pip_package .card-container {
   border-color: #CC8800;
 }
 html.dark .color-web {
-  background: darken(#CC8800, 10);
+  background: #996600;
 }
 html.dark .color-web .card-container {
-  border-color: darken(#CC8800, 10);
+  border-color: #996600;
 }
 
 main {

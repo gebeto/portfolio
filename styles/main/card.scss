@@ -1,3 +1,5 @@
+@use "sass:color";
+
 .card-grid {
 	max-width: 1000px;
 	margin: 0 auto;
@@ -85,9 +87,9 @@
 		}
 
 		html.dark & {
-			background: darken($color, 10);
+			background: color.adjust($color, $lightness: -10%);
 			.card-container {
-				border-color: darken($color, 10);
+				border-color: color.adjust($color, $lightness: -10%);
 			}
 		}
 	}
