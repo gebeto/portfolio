@@ -5,8 +5,7 @@ const clean = require('gulp-clean');
 
 const rename = require('gulp-rename');
 const nunjucks = require('gulp-nunjucks');
-const sass = require('gulp-sass');
-sass.compiler = require('node-sass')
+const sass = require('gulp-sass')(require('sass'));
 
 function serve() {
     browserSync.init({
@@ -17,7 +16,7 @@ function serve() {
 
 function buildStyles() {
 	return src('styles/index.scss')
-		.pipe(sass())
+		.pipe(sass().on('error', sass.logError))
 		.pipe(rename({ basename: 'styles' }))
 		.pipe(dest('./'));
 }
